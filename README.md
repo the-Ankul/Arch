@@ -12,3 +12,5 @@ An **ad-free, offline-first** Android note-taking & PDF annotation app built wit
 
 ## Download
 - [`ClearNotes-v1.3.0.apk`](./ClearNotes-v1.3.0.apk) (Android 8.0+ / minSdk 26)
+
+Everything is offline and free of charge!
