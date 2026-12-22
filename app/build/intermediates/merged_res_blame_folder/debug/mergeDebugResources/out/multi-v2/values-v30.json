@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.ankul.clearnotes.app-mergeDebugResources-43:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/mnt/external/android/.gradle/caches/9.6.1/transforms/f842a6eb63704b0329c59c9146dcc5e7/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

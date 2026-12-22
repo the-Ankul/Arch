@@ -1,0 +1,9 @@
+com.ankul.clearnotes
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+string app_name
+style Theme_ClearNotes
+xml backup_rules
+xml data_extraction_rules
+xml file_paths

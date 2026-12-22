@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="clearnotes-db" />
+    <include domain="file" path="clearnotes" />
+    <exclude domain="file" path="clearnotes/notebooks/*/source.pdf" />
+    <exclude domain="file" path="clearnotes/notebooks/*/pages/*.tmp" />
+    <exclude domain="file" path="clearnotes/notebooks/*/images/*.tmp" />
+</full-backup-content>
